@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>HW Test</title>
+</head>
+<body>
+  <h1>HW Tests</h1>
+
+  <script type="module">
+    import { 
+      sumArray, 
+      doubleArrayElements, 
+      SkillsManager, 
+      DateCalculator 
+    } from './script.js'
+
+    console.log("=== TEST #1 ===")
+    console.log(sumArray([1,2,3,4,5])) // 15
+
+    console.log("=== TEST #2 ===")
+    console.log(doubleArrayElements([1,2,3])) // [2,4,6]
+
+    console.log("=== TEST #3 ===")
+    const skills = new SkillsManager()
+    console.log(skills.addSkill("JS"))
+    console.log(skills.addSkill("C")) // null
+    console.log(skills.getAllSkills())
+
+    console.log("=== TEST #4 ===")
+    const dc = new DateCalculator("2023-01-01")
+    dc.addDays(5)
+    console.log(dc.getResult()) // 2023-01-06
+    dc.subtractDays(3)
+    console.log(dc.getResult()) // 2023-01-03
+  </script>
+</body>
+</html>
